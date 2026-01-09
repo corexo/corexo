@@ -1,29 +1,29 @@
-# Hallo, ich bin Oguz-Han! 👋
+# Hello, I'm Oguz-Han! 👋
 
 ### 👨‍💻 Full Stack Developer | Freelancer | Digital Solutions for Businesses
 
-Ich bin ein leidenschaftlicher Softwareentwickler aus Deutschland mit einem starken Fokus auf moderne Webtechnologien und skalierbare Infrastrukturen. Als Freelancer schlage ich die Brücke zwischen komplexer Softwareentwicklung und praxisnahen digitalen Lösungen für Unternehmen.
+I am a passionate software developer based in Germany, with a strong focus on modern web technologies and scalable infrastructure. As a freelancer, I bridge the gap between complex software engineering and practical digital solutions for businesses.
 
 ---
 
-### 🚀 Woran ich gerade arbeite
-* 🛠️ **Werkstatt Manager**: Eine umfassende ERP-Lösung für Kfz-Betriebe (Nuxt 3 & Node.js).
-* 📱 **Okami Points**: Ein digitales Kundenbindungssystem entwickelt mit Flutter & Dart.
-* 🎓 **B.Sc. Studium**: Mathematisch-technische Softwareentwicklung an der Fernuni Hagen.
+### 🚀 What I’m Working On
+* 🛠️ **Workshop Manager**: A comprehensive ERP solution for automotive businesses built with **Nuxt 3 & Node.js**.
+* 📱 **Okami Points**: A digital customer loyalty system developed using **Flutter & Dart**.
+* 🎓 **B.Sc. Studies**: Mathematical-Technical Software Engineering at the **University of Hagen**.
 
 ---
 
-### 💼 Services für Geschäfte & KMU
-Neben der Softwareentwicklung helfe ich Unternehmen dabei, digital sichtbar und effizienter zu werden:
-* 🌐 **Maßgeschneiderte Webseiten**: Professionelle, performante und SEO-optimierte Webauftritte für lokale Geschäfte.
-* 🛒 **E-Commerce & Buchungssysteme**: Aufbau von digitalen Verkaufskanälen und Terminverwaltung.
-* ⚡ **Performance & Modernisierung**: Optimierung bestehender Seiten für schnellere Ladezeiten und besseres Google-Ranking.
+### 💼 Services for Businesses & SMEs
+Beyond core software development, I help companies increase their digital visibility and efficiency:
+* 🌐 **Tailored Websites**: Professional, high-performance, and SEO-optimized web presence for local businesses.
+* 🛒 **E-Commerce & Booking Systems**: Building digital sales channels and appointment management systems.
+* ⚡ **Performance & Modernization**: Optimizing existing sites for faster load times and better Google rankings.
 
 ---
 
 ### 🛠️ Tech Stack
 
-| Bereich | Technologien |
+| Category | Technologies |
 | :--- | :--- |
 | **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Nuxt](https://img.shields.io/badge/-Nuxt_3-00DC82?style=flat-square&logo=nuxt.js&logoColor=white) ![Vue](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
@@ -33,5 +33,3 @@ Neben der Softwareentwicklung helfe ich Unternehmen dabei, digital sichtbar und 
 ---
 
 > "Code is like humor. When you have to explain it, it’s bad."
-
----
